@@ -27,3 +27,4 @@
 2. **Task 2 - Create admin page (Doing):** 
    * Create page Manager Account (Thuan Pham) (Done):`In page Manager Account contain two tag: Manager Teacher and Manager Student`
    * Implement Event for page Manager Account: `Add account, Import account with file excel, show all account, search account, delete account, edit account on two tag ` (dhnhan and pvthuan) Doing
+   * Event page manager Major 
