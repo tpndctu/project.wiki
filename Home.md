@@ -1,4 +1,19 @@
 ## _**This is Project Acuity**_
+### _**Install Thirtparty**_
+###### Install Node JS:  
+* `sudo apt-get install npm`
+
+###### Install Bower:
+* `sudo npm install bower -g`  
+
+###### Run project:
+* `cd acuity/src/main/resources/static`
+* `bower install angular-ui-router`
+* `bower install bootstrap`
+* `bower install angular-resource`
+* `mvn spring-boot:run`
+
+
 ### 1. _**Feature Page Admin:**_
 ***
 1. **Task 1 - Create User Info template (Done):**
