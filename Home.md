@@ -17,14 +17,17 @@
 * `mvn spring-boot:run`
 
 
+***
+
 ### 1. _**Feature Page Admin:**_
 ***
 1. **Task 1 - Create User Info template (Done):**
    * Show User Info on page (Done) (Nhan Dinh).
    * Edit User Info (Done) (Nhan Dinh).
    * Change password (Done) (Nhan Dinh).
-   * Show detail curriculum vitae of user info (Doing)(Nhan DInh)
+   * Show detail curriculum vitae of user info (Doing)(Nhan DInh).
 2. **Task 2 - Create admin page (Doing):** 
+   * Design model in backend server (Doing) (Nhan Dinh)
    * Create page Manager Account (Thuan Pham) (Done):`In page Manager Account contain two tag: Manager Teacher and Manager Student`
    * Implement Event for page Manager Account: `Add account, Import account with file excel, show all account, search account, delete account, edit account on two tag ` (dhnhan and pvthuan) Doing
    * Event page manager Major 
